@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0216/WYG/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 于湖居士文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 10:13:21.272553'
+  source:
+    repository: kanripo
+    path: KR4d0216/KR4d0216_040.txt
+hash: sha256:1c76cb07dd4f39d7e264b103b826fa37d977e746ef6e13d98cdfb19080c4a632
