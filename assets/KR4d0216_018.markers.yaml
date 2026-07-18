@@ -373,6 +373,7 @@ markers:
   - {type: variant, offset: 846, length: 1, content: 琦, SBCK: 􅄾}
   - {type: substitution, offset: 851, original: 灾, replacement: 災, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16581}}
   - {type: punctuation, offset: 856, content: (, id: KR4d0216_krp_018-bkkpn1}
+  - {type: voice, offset: 856, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 857, content: /, id: KR4d0216_krp_018-bkkpn2}
   - {type: punctuation, offset: 858, content: ), id: KR4d0216_krp_018-bkkpn3}
   - {type: 'kr:newline', offset: 858, content: '
@@ -1292,4 +1293,4 @@ markers:
 
       ', id: KR4d0216_krp_018-bkkkrnewl228}
   back: []
-hash: sha256:dd51873fdb023d2a010fc9ef5880599fcb4151a6e0574fc75e4c2341b97412cf
+hash: sha256:1a9941c3bd12d44bebe36cbf85272261724f30b8de45df621629fe7f02150074
