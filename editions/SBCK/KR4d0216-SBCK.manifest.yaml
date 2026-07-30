@@ -58,7 +58,7 @@ assets:
   - {seq: 38, filename: KR4d0216_038-SBCK.yaml, hash: 'sha256:3e70ff645522423f22350214dc47bfa05b74047de5611a9d71ad55e989cf7008'}
   - {seq: 39, filename: KR4d0216_039-SBCK.yaml, hash: 'sha256:823d99c102a6cc5147156d89940aff1139c9d3b920491fdf1e626b2a84de50ed'}
   - {seq: 40, filename: KR4d0216_040-SBCK.yaml, hash: 'sha256:4f98b4f0ec01b2b837b80afb03cc51eb7b90b5b61d979d42556d6b8bab94b607'}
-  - {seq: 41, filename: KR4d0216_041-SBCK.yaml, hash: 'sha256:4d6edbcdd1849ce590d11061dc69673b9ee0646cc944c26ec3a359b14f4e4379'}
+  - {seq: 41, filename: KR4d0216_041-SBCK.yaml, hash: 'sha256:7a78352a41428cd5fd97fc41f98f9c621e1c6d436279d6e9dbea134f2098ac84'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR4d0216_000-SBCK.markers.yaml, hash: 'sha256:b8a756079c20d0751d2e2ac55a929720595a6df9d00dc2e6a0bd123a1bfc1a34'}
   - {seq: 1, role: markers, filename: assets/KR4d0216_001-SBCK.markers.yaml, hash: 'sha256:8e19c4b0573acaee231ceaf3774327f0f2edff197c877d4c15c7cefc5ab33016'}
@@ -101,7 +101,7 @@ assets:
   - {seq: 38, role: markers, filename: assets/KR4d0216_038-SBCK.markers.yaml, hash: 'sha256:f4b1d9df1a08a91a76e30f0f07f6951190c2c48d56e52d4a61d448cf053d32eb'}
   - {seq: 39, role: markers, filename: assets/KR4d0216_039-SBCK.markers.yaml, hash: 'sha256:d6ba5d4a1f472dd1dc7f38e9e45cd918b4105e40a541b267c4aa98e9b540576b'}
   - {seq: 40, role: markers, filename: assets/KR4d0216_040-SBCK.markers.yaml, hash: 'sha256:7e9b4038839c5b24fd51f3a8707dc9eb0ebe5684f11aeb93d28c6fc16ea6c1c1'}
-  - {seq: 41, role: markers, filename: assets/KR4d0216_041-SBCK.markers.yaml, hash: 'sha256:0499d82d505b8abee330ce55d11b436ed7e733f145f1f6e343a87837e6e8bbe4'}
+  - {seq: 41, role: markers, filename: assets/KR4d0216_041-SBCK.markers.yaml, hash: 'sha256:4e93e07bc6a9e5c2fdef03df33c36ff07cd3ed3077229796b0bda7cb659bd42d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -518,9 +518,9 @@ table_of_contents:
     marker_id: KR4d0216_SBCK_041-1a
     span:
     - body
-    - 0
-    - 6622
+    - 262
+    - 6884
   label: juan 041
   type: section
   level: 1
-hash: sha256:abe4a3965037bfa8dc3fe1d76330116494d6f0a1293ba808a3c14f51622d5781
+hash: sha256:6e8428b92d5d17fe4dfa64f83cc994d7d11a273482c40718903147b2a8444569
